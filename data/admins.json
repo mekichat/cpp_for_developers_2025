@@ -1,0 +1,10 @@
+[
+    {
+        "cardId": "CA1",
+        "email": "bob@domain.com",
+        "id": "A1",
+        "name": "Bob",
+        "password": "Secr3t!#",
+        "phone": "+46712345678"
+    }
+]

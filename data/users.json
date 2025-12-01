@@ -1,0 +1,37 @@
+[
+    {
+        "cardId": "CU1",
+        "email": "robert@gmail.com",
+        "id": "U1",
+        "name": "Robert James",
+        "phone": "0703156432"
+    },
+    {
+        "cardId": "CU2",
+        "email": "hanna@yahoo.com",
+        "id": "U2",
+        "name": "Hanna",
+        "phone": "0765123146"
+    },
+    {
+        "cardId": "CU3",
+        "email": "abel@gmail.com",
+        "id": "U3",
+        "name": "Abel",
+        "phone": "0707123154"
+    },
+    {
+        "cardId": "CU7",
+        "email": "nebile@hotmail.com",
+        "id": "U7",
+        "name": "Nebile",
+        "phone": "0706124567"
+    },
+    {
+        "cardId": "Cu4",
+        "email": "haile@yhaoo.com",
+        "id": "U4",
+        "name": "Haile",
+        "phone": "0706234165"
+    }
+]

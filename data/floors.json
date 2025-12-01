@@ -1,0 +1,27 @@
+[
+    {
+        "clearanceLevel": 1,
+        "id": "F1",
+        "name": "Ground Floor"
+    },
+    {
+        "clearanceLevel": 2,
+        "id": "F2",
+        "name": "Second Floor"
+    },
+    {
+        "clearanceLevel": 3,
+        "id": "F3",
+        "name": "Third Floor"
+    },
+    {
+        "clearanceLevel": 4,
+        "id": "F4",
+        "name": "Forth Floor"
+    },
+    {
+        "clearanceLevel": 5,
+        "id": "F5",
+        "name": "NewFloor"
+    }
+]

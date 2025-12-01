@@ -1,0 +1,32 @@
+[
+    {
+        "clearanceLevel": 2,
+        "id": "CU7",
+        "ownerId": "U7"
+    },
+    {
+        "clearanceLevel": 3,
+        "id": "CU3",
+        "ownerId": "U3"
+    },
+    {
+        "clearanceLevel": 5,
+        "id": "CA1",
+        "ownerId": "A1"
+    },
+    {
+        "clearanceLevel": 4,
+        "id": "Cu4",
+        "ownerId": "U4"
+    },
+    {
+        "clearanceLevel": 2,
+        "id": "CU2",
+        "ownerId": "U2"
+    },
+    {
+        "clearanceLevel": 1,
+        "id": "CU1",
+        "ownerId": "U1"
+    }
+]
